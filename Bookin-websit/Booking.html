@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="so">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soomaal Booking</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      /* basic page styles (kept from original) */
+      body {
+        font-family: Arial, sans-serif;
+        background: #f3f1f3dc;
+        margin: 0;
+        padding: 0;
+        color: #012704fa;
+      }
+      .container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 30px auto;
+      }
+      header.site-header {
+        background: #2d3e50;
+        color: #fff;
+        padding: 20px 0;
+      }
+      header.site-header h1 {
+        margin: 0;
+      }
+      nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0 0;
+        display: flex;
+        gap: 12px;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      /* hotel cards */
+      .hotels {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        margin-bottom: 32px;
+      }
+      .hotel-card {
+        background: #519748;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        width: 320px;
+        overflow: hidden;
+        transition: transform 0.2s;
+      }
+      .hotel-card:hover {
+        transform: translateY(-5px) scale(1.03);
+      }
+      .hotel-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .hotel-info {
+        padding: 16px;
+      }
+      .hotel-info h3 {
+        margin: 0 0 10px 0;
+        color: #2d3e50;
+      }
+      .hotel-info p {
+        margin: 0 0 12px 0;
+        color: #555;
+      }
+      .book-btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #2d3e50;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+      .book-btn:hover {
+        background: #1a2533;
+      }
+
+      /* tutorial and contact */
+      .card {
+        background: #fff;
+        border-radius: 8px;
+        padding: 18px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        margin-bottom: 20px;
+      }
+      .video-wrap {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+      .video-wrap iframe {
+        max-width: 100%;
+        border: none;
+      }
+      form label {
+        display: block;
+        margin-bottom: 10px;
+      }
+      input,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        box-sizing: border-box;
+        margin-top: 4px;
+      }
+      .btn {
+        background: #2d3e50;
+        color: #fff;
+        border: none;
+        padding: 10px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Soomaal Booking</h1>
+        <nav>
+          <ul>
+            <li><a href="#hotels">Hoteelada</a></li>
+            <li><a href="#tutorial">Tilmaamaha</a></li>
+            <li><a href="#contact">Nagala Soo Xiriir</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" role="main">
+      <!-- Hotels section (merged from first doc) -->
+      <section id="hotels" class="card" aria-labelledby="hotels-heading">
+        <h2 id="hotels-heading">Hoteelada La Heli Karo</h2>
+        <p>Ka hel hoteelada ugu quruxda badan ee aad ka dalban karto!</p>
+        <div class="hotels" aria-live="polite">
+          <div class="hotel-card">
+            <img
+              src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+              alt="Hotel 1"
+            />
+            <div class="hotel-info">
+              <h3>Hotel Qurux Badan</h3>
+              <p>Ku raaxayso adeeg heer sare ah iyo aragti cajiib ah.</p>
+              <a href="#" class="book-btn">Booqo Hadda</a>
+            </div>
+          </div>
+          <div class="hotel-card">
+            <img
+              src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80"
+              alt="Hotel 2"
+            />
+            <div class="hotel-info">
+              <h3>Hotel Casri ah</h3>
+              <p>Qolal nadiif ah iyo adeeg degdeg ah.</p>
+              <a href="#" class="book-btn">Booqo Hadda</a>
+            </div>
+          </div>
+          <div class="hotel-card">
+            <img
+              src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80"
+              alt="Hotel 3"
+            />
+            <div class="hotel-info">
+              <h3>Hotel Xeebta</h3>
+              <p>Ku naso xeebta iyo muuqaal qurux badan.</p>
+              <a href="#" class="book-btn">Booqo Hadda</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tutorial section (from second doc) -->
+      <section id="tutorial" class="card" aria-labelledby="tutorial-heading">
+        <h2 id="tutorial-heading">Tilmaamaha Isticmaalaha</h2>
+        <p>
+          Fiiri muuqaalka hoose si aad u barato sida loo isticmaalo boggayaga:
+        </p>
+
+        <div class="video-wrap">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <div class="video-description">
+            <p>
+              Fiiri muuqaalka si aad u barato sida loo isticmaalo boggayaga.
+            </p>
+          </div>
+        </div>
+
+        <h4>Tallaabooyinka Muhiimka ah</h4>
+        <ol>
+          <li>Ku dhufo menu-ga si aad u booqato qaybaha kala duwan.</li>
+          <li>
+            Ku dhufo "Ogow Adeegyadeena" si aad u aragto faahfaahinta adeegyada.
+          </li>
+          <li>
+            Haddii aad rabto inaad nala xiriirto, tag qaybta "Nagala Soo Xiriir"
+            hoose.
+          </li>
+        </ol>
+
+        <p class="note">
+          Haddii aadan rabin inaad isticmaasho YouTube, waxaad bedeli kartaa
+          <code>&lt;iframe&gt;</code> ama isticmaal
+          <code>&lt;video&gt;</code> tag oo aad geli karto fayl muuqaal ah oo
+          deegaanka ah.
+        </p>
+      </section>
+
+      <!-- Contact section (merged, with form and contact details) -->
+      <section id="contact" class="card" aria-labelledby="contact-heading">
+        <h3 id="contact-heading">Nagala Soo Xiriir</h3>
+        <p>
+          Haddii aad qabto su'aalo ama aad u baahan tahay caawimaad, fadlan
+          nagala soo xiriir:
+        </p>
+        <ul>
+          <li>Email: soomaalbooking@gmail.com</li>
+          <li>Telefoon: +252 617216163</li>
+          <li>Cinwaanka: Muqdisho, Soomaaliya</li>
+        </ul>
+
+        <form id="contactForm" aria-label="Foomka xiriirka">
+          <label>
+            Magac
+            <input type="text" id="name" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" name="email" required />
+          </label>
+          <label>
+            Fariin
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn">Dir Fariin</button>
+        </form>
+        <p id="formMessage" class="hidden" aria-live="polite"></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; <span id="year"></span> Hotel Kaab. Xuquuqda way dhowrnaan.
+        </p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
